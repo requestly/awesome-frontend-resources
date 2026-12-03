@@ -72,6 +72,8 @@ The journey of becoming a frontend developer can feel overwhelming, but structur
 
 ### Online Library
 
+- [Refto Explore](https://refto.one/explore) — Free curated website inspiration and web design reference gallery featuring landing pages, SaaS websites, portfolios, and interaction design patterns.
+
 - [Open Library](https://openlibrary.org/) — A vast digital library offering free access to millions of books, including many on programming and JavaScript.
 
 ### Tutorials
